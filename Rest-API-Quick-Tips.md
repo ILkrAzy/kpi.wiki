@@ -16,26 +16,27 @@ Update a specific resource (by an identifier) or a collection of resources. Can 
 Remove/delete a specific resource by an identifier.
 ### POST
 Create a new resource. Also a catch-all verb for operations that don't fit into the other categories.
-##Note
+## Note
 GET requests must not change any underlying resource data. Measurements and tracking which update data may still occur, but the resource data identified by the URI should not change.
 
-Provide Sensible Resource Names
+## Provide Sensible Resource Names
+
 Producing a great API is 80% art and 20% science. Creating a URL hierarchy representing sensible resources is the art part. Having sensible resource names (which are just URL paths, such as /customers/12345/orders) improves the clarity of what a given request does.
 
 Appropriate resource names provide context for a service request, increasing understandability of the API. Resources are viewed hierarchically via their URI names, offering consumers a friendly, easily-understood hierarchy of resources to leverage in their applications.
 
 Here are some quick-hit rules for URL path (resource name) design:
 
-Use identifiers in your URLs instead of in the query-string. Using URL query-string parameters is fantastic for filtering, but not for resource names.
-Good: /users/12345
-Poor: /api?type=user&id=23
-Leverage the hierarchical nature of the URL to imply structure.
-Design for your clients, not for your data.
-Resource names should be nouns. Avoid verbs as resource names, to improve clarity. Use the HTTP methods to specify the verb portion of the request.
-Use plurals in URL segments to keep your API URIs consistent across all HTTP methods, using the collection metaphor.
-Recommended: /customers/33245/orders/8769/lineitems/1
-Not: /customer/33245/order/8769/lineitem/1
-Avoid using collection verbiage in URLs. For example 'customer_list' as a resource. Use pluralization to indicate the collection metaphor (e.g. customers vs. customer_list).
+ * Use identifiers in your URLs instead of in the query-string. Using URL query-string parameters is fantastic for filtering, but not for resource names.
+   * **Good**: /users/12345
+   * **Poor**: /api?type=user&id=23
+ * Leverage the hierarchical nature of the URL to imply structure.
+ * Design for your clients, not for your data.
+ * Resource names should be nouns. Avoid verbs as resource names, to improve clarity. Use the HTTP methods to specify the verb portion of the request.
+ * Use plurals in URL segments to keep your API URIs consistent across all HTTP methods, using the collection metaphor.
+   * Recommended: /customers/33245/orders/8769/lineitems/1
+   * Not: /customer/33245/order/8769/lineitem/1
+ * Avoid using collection verbiage in URLs. For example 'customer_list' as a resource. Use pluralization to indicate the collection metaphor (e.g. customers vs. customer_list).
 Use lower-case in URL segments, separating words with underscores ('_') or hyphens ('-'). Some servers ignore case so it's best to be clear.
 Keep URLs as short as possible, with as few segments as makes sense.
 Use HTTP Response Codes to Indicate Status
