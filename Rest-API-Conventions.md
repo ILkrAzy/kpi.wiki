@@ -96,4 +96,6 @@ Regarding linking formats, there are many. The HTTP Web Linking Specification (R
 
 At the very least, place links in the HTTP Link header as recommended in the specification, or embrace a JSON representation of this HTTP link style (such as Atom-style links, see: RFC4287) in your JSON representations. Later, you can layer in more complex linking styles such as HAL+JSON, Siren, Collection+JSON, and/or JSON-LD, etc. as your REST APIs become more mature.
 
-## _Ref_: [http://www.restapitutorial.com/lessons/restquicktips.html](http://www.restapitutorial.com/lessons/restquicktips.html)
+## _Ref_: 
+### [http://www.restapitutorial.com/lessons/restquicktips.html](http://www.restapitutorial.com/lessons/restquicktips.html)
+### [https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design](https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design)
